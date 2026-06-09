@@ -1,0 +1,25 @@
+{
+  "name": "candy-casino-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Academic hexagonal monorepo for a Candy Casino platform using virtual Caramelos.",
+  "type": "module",
+  "packageManager": "pnpm@10.28.1",
+  "engines": {
+    "node": ">=20.20.0",
+    "pnpm": ">=10.0.0",
+    "npm": "please-use-pnpm"
+  },
+  "scripts": {
+    "build": "pnpm -r --if-present build",
+    "test": "pnpm -r --if-present test",
+    "lint": "pnpm -r --if-present lint",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test:domain-smoke": "tsc -p packages/domain/tsconfig.json && node scripts/domain-smoke-test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14"
+  }
+}

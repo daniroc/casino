@@ -1,0 +1,128 @@
+:root {
+  color-scheme: light;
+
+  --font-family-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-family-mono: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  --color-background: hsl(38 100% 97%);
+  --color-surface: hsl(0 0% 100%);
+  --color-surface-elevated: hsl(36 100% 99%);
+  --color-surface-muted: hsl(36 68% 93%);
+  --color-text: hsl(252 34% 13%);
+  --color-text-muted: hsl(257 12% 42%);
+  --color-border: hsl(31 50% 82%);
+  --color-focus: hsl(327 88% 48%);
+
+  --color-primary: hsl(330 78% 46%);
+  --color-primary-contrast: hsl(0 0% 100%);
+  --color-primary-hover: hsl(330 82% 39%);
+  --color-secondary: hsl(271 81% 56%);
+  --color-secondary-contrast: hsl(0 0% 100%);
+  --color-accent: hsl(38 95% 52%);
+  --color-accent-contrast: hsl(252 34% 13%);
+
+  --color-success: hsl(152 66% 36%);
+  --color-warning: hsl(32 95% 44%);
+  --color-danger: hsl(356 75% 48%);
+  --color-info: hsl(205 82% 44%);
+
+  --shadow-sm: 0 1px 2px hsl(252 34% 13% / 0.08);
+  --shadow-md: 0 12px 30px hsl(330 78% 46% / 0.14);
+  --shadow-lg: 0 22px 55px hsl(252 34% 13% / 0.16);
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-pill: 999rem;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-background: hsl(252 41% 7%);
+  --color-surface: hsl(252 34% 11%);
+  --color-surface-elevated: hsl(252 30% 15%);
+  --color-surface-muted: hsl(254 26% 20%);
+  --color-text: hsl(35 100% 96%);
+  --color-text-muted: hsl(34 35% 75%);
+  --color-border: hsl(256 22% 30%);
+  --color-focus: hsl(330 90% 68%);
+
+  --color-primary: hsl(330 90% 68%);
+  --color-primary-contrast: hsl(252 41% 7%);
+  --color-primary-hover: hsl(330 92% 74%);
+  --color-secondary: hsl(271 88% 72%);
+  --color-secondary-contrast: hsl(252 41% 7%);
+  --color-accent: hsl(39 100% 64%);
+  --color-accent-contrast: hsl(252 41% 7%);
+
+  --color-success: hsl(152 63% 52%);
+  --color-warning: hsl(35 100% 62%);
+  --color-danger: hsl(356 88% 68%);
+  --color-info: hsl(205 90% 66%);
+
+  --shadow-sm: 0 1px 2px hsl(0 0% 0% / 0.35);
+  --shadow-md: 0 12px 30px hsl(0 0% 0% / 0.32);
+  --shadow-lg: 0 22px 55px hsl(0 0% 0% / 0.42);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+
+    --color-background: hsl(252 41% 7%);
+    --color-surface: hsl(252 34% 11%);
+    --color-surface-elevated: hsl(252 30% 15%);
+    --color-surface-muted: hsl(254 26% 20%);
+    --color-text: hsl(35 100% 96%);
+    --color-text-muted: hsl(34 35% 75%);
+    --color-border: hsl(256 22% 30%);
+    --color-focus: hsl(330 90% 68%);
+
+    --color-primary: hsl(330 90% 68%);
+    --color-primary-contrast: hsl(252 41% 7%);
+    --color-primary-hover: hsl(330 92% 74%);
+    --color-secondary: hsl(271 88% 72%);
+    --color-secondary-contrast: hsl(252 41% 7%);
+    --color-accent: hsl(39 100% 64%);
+    --color-accent-contrast: hsl(252 41% 7%);
+
+    --color-success: hsl(152 63% 52%);
+    --color-warning: hsl(35 100% 62%);
+    --color-danger: hsl(356 88% 68%);
+    --color-info: hsl(205 90% 66%);
+
+    --shadow-sm: 0 1px 2px hsl(0 0% 0% / 0.35);
+    --shadow-md: 0 12px 30px hsl(0 0% 0% / 0.32);
+    --shadow-lg: 0 22px 55px hsl(0 0% 0% / 0.42);
+  }
+}
+
+html {
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-family-sans);
+}
+
+body {
+  min-block-size: 100vh;
+  margin: 0;
+  background: var(--color-background);
+  color: var(--color-text);
+}
+
+:focus-visible {
+  outline: 0.1875rem solid var(--color-focus);
+  outline-offset: 0.1875rem;
+}
